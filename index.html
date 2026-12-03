@@ -38,7 +38,6 @@
 
       <div class="menu-actions">
         <button id="shop-open">BALL SHOP</button>
-        <button id="records-open">RECORDS</button>
         <button id="sound-toggle">SOUND: ON</button>
       </div>
 
@@ -103,30 +102,6 @@
       </div>
     </section>
 
-    <section id="records" class="overlay hidden">
-      <div class="panel records-panel">
-        <button class="close" id="records-close">×</button>
-        <p class="eyebrow">YOUR PERSONAL BESTS</p>
-        <h2>RECORDS</h2>
-        <div class="record-list">
-          <div class="record-card">
-            <small>🏆 TODAY'S BEST</small>
-            <b id="daily-record">00:00</b>
-          </div>
-          <div class="record-card">
-            <small>⚡ THIS WEEK'S BEST</small>
-            <b id="weekly-record">00:00</b>
-          </div>
-          <div class="record-card record-highlight">
-            <small>👑 ALL-TIME BEST</small>
-            <b id="alltime-record">00:00</b>
-          </div>
-        </div>
-        <p class="record-note">Your best survival time in each period.</p>
-        <button id="records-back" class="primary">BACK TO MENU</button>
-      </div>
-    </section>
-
     <section id="shop" class="overlay hidden">
       <div class="panel shop-panel">
         <button class="close" id="shop-close">×</button>
@@ -143,7 +118,7 @@
 
   </main>
 
-  <!-- Error reporting for iPhone debugging -->
+  <!-- Error reporting -->
   <script>
     function showError(message) {
       let box = document.getElementById('rr2-debug-error');
@@ -187,6 +162,7 @@
     });
   </script>
 
+  <!-- Main game JavaScript -->
   <script type="module" src="./src/main.js"></script>
 </body>
 </html>
